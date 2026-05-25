@@ -1,5 +1,3 @@
-// sfetch: a tiny neofetch-style system summary for Windows, written in S+.
-
 fn firstLine(text) {
   let parts = split(text, "\n");
   return parts[0];
